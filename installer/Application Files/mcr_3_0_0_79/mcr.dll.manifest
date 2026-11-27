@@ -1413,13 +1413,31 @@
       <dsig:DigestValue>EbcMXKHL3bCU5jcw3bKIkT3AX7vkOPvOJg/5l+gvBxI=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Magocloud.Playwright.dll" size="310272">
+  <file name="ImageReportDiff.dll" size="15360">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>g76FcaxFrdncVHnIlkbk/VWz+lyUWqFUxp1oqPMvfPQ=</dsig:DigestValue>
+      <dsig:DigestValue>qh9c7N692lx9MYD2kV3KGgbGz5OwGJBaMcuntkJMvqs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ImageReportDiff.exe" size="162304">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ek6ZC3p6GSpUGZrkWwpG/bedT0Q/9gZwzLvlUPQB/vU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Magocloud.Playwright.dll" size="317952">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>S5AMGrwY2ALwIll5vwEjcBYropzKB4Joewlnj5BbEDI=</dsig:DigestValue>
     </hash>
   </file>
   <file name="MicroCom.Runtime.dll" size="14336">
@@ -1737,6 +1755,24 @@
       <dsig:DigestValue>4ryv4WYP5FQ/6d/Kvtly7I0yJZ5eqACUYs4d4jxwNMI=</dsig:DigestValue>
     </hash>
   </file>
+  <file name="OpenCvSharp.dll" size="1003008">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>sOIGfTc1a6UE6BnRUxj48gn1jx2qN/2V8ULMhjenjf8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="OpenCvSharpExtern.dll" size="68574720">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>My1aw8z9Ds0l+y7NrgF6ycQkjwE4eHRo1Rd0gmAHCUw=</dsig:DigestValue>
+    </hash>
+  </file>
   <file name="Otp.NET.dll" size="17920">
     <hash>
       <dsig:Transforms>
@@ -1971,6 +2007,15 @@
       <dsig:DigestValue>GTxlaA+j6IzKulYvVXVSY7PPLSathR9+fk/nLQjlM1g=</dsig:DigestValue>
     </hash>
   </file>
+  <file name="Tesseract.dll" size="128512">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>mdYxi0O60EgqyUfxp9YMOv9DmmT7mMAE+S/mDUhubqw=</dsig:DigestValue>
+    </hash>
+  </file>
   <file name="Tmds.DBus.Protocol.dll" size="200704">
     <hash>
       <dsig:Transforms>
@@ -2061,13 +2106,13 @@
       <dsig:DigestValue>exVkp9+vx8srs4wmFbzwMdQ9PV8uIBnGcRz1xTgUAcg=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="data\interceptor.js" size="276085">
+  <file name="data\interceptor.js" size="277772">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>0hkE4WmiYTLQPVXBr2oT4jw12BhOaDElB2/8FbP98ow=</dsig:DigestValue>
+      <dsig:DigestValue>7KxYv9XoKFm9kWnpBcaE6pPwzjY1nP1b52AaUTUdO/8=</dsig:DigestValue>
     </hash>
   </file>
   <file name="data\select.js" size="673">
@@ -2106,31 +2151,31 @@
       <dsig:DigestValue>mg2V6MqqhSxw0IWvakCnRCQhcq2eo/1rx1mYdaih280=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="mcPlayer.zip" size="117286">
+  <file name="mcPlayer.zip" size="119317">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>CcpT7Y3hQfsPAzsGc+gtqPS1NJqL9WQfCkHonbmBs3Y=</dsig:DigestValue>
+      <dsig:DigestValue>DMcLUdAAB2S5NfrbJBcRlkcsYAWTdeY6YPokjvIC41c=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="mcr.deps.json" size="65007">
+  <file name="mcr.deps.json" size="73296">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>aqw9t+9AFrm4Qlo1zlm6G5jqSEStOPY1bgupmIWUiUc=</dsig:DigestValue>
+      <dsig:DigestValue>+BE6Uzi9Y85rEUr6fApZVt/DWLd/DMy82om5fKAtrOY=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="mcr.dll" size="5914576">
+  <file name="mcr.dll" size="5926352">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3ZybbwTdM1Gr4cEyNCaT1Xj3gymke0h2quNHUVxBqwA=</dsig:DigestValue>
+      <dsig:DigestValue>u5WjPWE9KmRv8YEIxdj4HpXKbrMCF5/Gj9jlewCPyCI=</dsig:DigestValue>
     </hash>
   </file>
   <file name="mcr.exe" size="207312">
@@ -2139,7 +2184,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>VS8e+gAQQmfN4w21nRiGJqbSe3fbXAM2IUkCpsaDCf8=</dsig:DigestValue>
+      <dsig:DigestValue>rTZwEcbcbirNDm9SuEGw1mm8EncGfZKrtBTmzBnJgkc=</dsig:DigestValue>
     </hash>
   </file>
   <file name="mcr.runtimeconfig.json" size="342">
@@ -2149,6 +2194,15 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>wjCjF6VN2WC8vrXzR/UuGNxmWib379ohWfztmlrH4Jc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="opencv_videoio_ffmpeg4130_64.dll" size="28578304">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/MYUZyFZCUo1gVt+ooGaZIy/hsMNkMV+jGuhQy9ZRUg=</dsig:DigestValue>
     </hash>
   </file>
   <file name="playwright.ps1" size="412">
@@ -2169,4 +2223,40 @@
       <dsig:DigestValue>aHBcTvmrgY8pVqeOBfP+/OUBoUSHk7BztGEQvrSbR9Y=</dsig:DigestValue>
     </hash>
   </file>
-<publisherIdentity name="CN=Zucchetti SpA, O=Zucchetti SpA, L=Lodi, S=Lombardia, C=IT" issuerKeyHash="6837e0ebb63bf85f1186fbfe617b088865f44e42" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>O70/7vS97cTOwBgut+MziQduEav/mgn59UwvX/CK/8E=</DigestValue></Reference></SignedInfo><SignatureValue>KWT1f1WcUYhL0QTdcKHNYrB4dLOBztwfe+dBXfj5+0dXfXXzySMXC+rE/5EPykEagYLCbJ/Gwb+pcVJpJSp1nZIbxfVOy9y1HA7cycmVjyH7bNssPpBedTOqFo1vsEytB+if2G/W5MbLCZhoF69fciNZ5Xpxp19DUwm71r2Vfig4FVAFfeez493xS+QVg2WAIPd8k35AptrxNho4pe85hywJ2u+z/kM1/dev5H13jXNZHZGAF3ClegiA7ULD4ETIj2kM6h5A4slmLbABJ96WRZYDwN9gwmgchUvCLBjVWVKuoBWqrG2vENWkF/ITN+zB2133446z0jRyDl3gBsgDI7UEcMznHtiCRaa7hlDITTB96X9KXEcIIHiez3OvD8N1AwO2fA5t3JNgT/vIYx5FAB30c+1nCVvpMZEn0KYgUIrlfY7zmkpM0+C9KoIvDQAqYsiSsB+641+Gob1q0ylrNItVZxJTwRuN7BkJm3MwQ2s1KJZQY8wvNVP8DxMOL3CatXBreUyGEZGlUyDYqK1ed7HjFyiRdM3wDx5O5FUkhO+Vb25FGvc/PFyNRfRQhwkfieYMKCVfXRP4zRkAnE4VVE2NR7mz++njX5hMH8yzQiQfKSMsVP/ek7hT+B1P1nWZvaer6qXX8L/Osv4s+CDmRWLUwUi9mkW6/yERQDOilUw=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>3TaQlQcBgxfabFLVq5czkhW1gTdCfXaoUnx2VRkKnlDbeA/mktrWbKwKBQCGLboy734CoJz/7aQys0sQJ25CLh7Btcu8OKpTgyV1oO4sIg8z2XYOA258LFYW0dlDdkBpU6nOsaSIUbefsa+2WLOA9V1BI7P54GbSVPbcam9AsM4bI6pH+PxxPHIR24LLXOxmLx6UMiP3QILtPlasERpDL/l19mnpAr8EaHavGBHLYgZRtqxS5fG6o4fG+Dkd9l2Mxveb3OGXLesJquS3h9NRfVwEEImjTUMRcHIJwNxz1hm9d8yxWUc5M2jhiN3FMsvHRgi6/skIEAvZuNX6obNG3Sm/PR3+M+KNVEa0BS0zHUGzEjbw6KzS4fKLFWtnkdYwE5g3A0nrkX8YURP5YoySbkV07qJ/cu+pgcfmU5oCk8bIUYFK3cVCuRGsqbCj1h8jjriXSXeifgx47CvTHA2XozCuYnUeoZQkmc+nhF7LqrbRdRtJVXdQpucb5N/QoDW0z9XmIY33fLWnPH86yK9MP3QP95B03VR4vgW0zzHzeYOC8pU/eKLdMjlgE4NXmI7p1a+cwjQXA6H9yJ6N0v4g/c1fI1sjHCrihZ7V9+JgojZSbBCST/PsWp+IrZSK5xvNZNfT1NgV+u5l3SKaLcxY+lzzypd/3YTHoGdI3I74Jak=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="c1ff8af05f2f4cf5f9099affab116e078933e3b72e18c0cec4edbdf4ee3fbd3b" Description="" Url=""><as:assemblyIdentity name="mcr.exe" version="3.0.0.79" publicKeyToken="ac16bcc02850b6f8" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=Zucchetti SpA, O=Zucchetti SpA, L=Lodi, S=Lombardia, C=IT</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>MI7aCDAk6QHLu77G8owLs6ZF/4EoImaqcOEW39KIdn0=</DigestValue></Reference></SignedInfo><SignatureValue>TtRtmoF7SLHXbhI8/80PS9pmN/S2if/LVHGxVZGDt5Hmhx5O25dNIj/ciiPqRfck98Et/FVJi8y9wLOD0mnE7hFlw3796VyxyEmGiQSpRn4fC428qoNCOY7lWZs7z9jTt1D9vMSFph+CbFx2xxsIXrLOX+6UgtY5FFjZqaFjbbNIGh8j/FO+2EVPcz1qoYtrm0BHuutneTgiXrIXRM4aH+XPTrd6lrH3QplEZIRq/oXn+nWwqvokF1B0oF3V+ZUNIVxooqMBHlsobLfZilDZ1bAMIYKVhin+cASf8i+IcOJGsEFCmzspW/PGXzWBMNAjfvQg+Zb7+3HvH73N0eUAq0Wlxbk++jqmVAKB6Vm+51QAcMf9o3Q/pb9nUEMfbWiaEhHbsHvLFxbq4FkWcQcuzemeTQNDcIlPM4cJIcj8RwKCFPpQRr0oJpxGiQTrTz87qkWIiBMIJ9dyo9MFd2Sdg6bjIvPrupwilS2s1VXijVUzoZ1GyI0IxTTdeKboteyU1bgMl2VJKQFa6MSUZQVdnqCF6IMw19jIqpjryT2EC5w3Ro3ofV+Vg//QdwtYdp5cQ9PmNe4HH7TdPdbRAbCbrucaIK6m374zjzcDLuxyGlvIGwXyF8KUx7oruVvbGZtKymZOL2XEyy6WFCy2sWaQq6necxjcc6YxfFyflTkCsU8=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>3TaQlQcBgxfabFLVq5czkhW1gTdCfXaoUnx2VRkKnlDbeA/mktrWbKwKBQCGLboy734CoJz/7aQys0sQJ25CLh7Btcu8OKpTgyV1oO4sIg8z2XYOA258LFYW0dlDdkBpU6nOsaSIUbefsa+2WLOA9V1BI7P54GbSVPbcam9AsM4bI6pH+PxxPHIR24LLXOxmLx6UMiP3QILtPlasERpDL/l19mnpAr8EaHavGBHLYgZRtqxS5fG6o4fG+Dkd9l2Mxveb3OGXLesJquS3h9NRfVwEEImjTUMRcHIJwNxz1hm9d8yxWUc5M2jhiN3FMsvHRgi6/skIEAvZuNX6obNG3Sm/PR3+M+KNVEa0BS0zHUGzEjbw6KzS4fKLFWtnkdYwE5g3A0nrkX8YURP5YoySbkV07qJ/cu+pgcfmU5oCk8bIUYFK3cVCuRGsqbCj1h8jjriXSXeifgx47CvTHA2XozCuYnUeoZQkmc+nhF7LqrbRdRtJVXdQpucb5N/QoDW0z9XmIY33fLWnPH86yK9MP3QP95B03VR4vgW0zzHzeYOC8pU/eKLdMjlgE4NXmI7p1a+cwjQXA6H9yJ6N0v4g/c1fI1sjHCrihZ7V9+JgojZSbBCST/PsWp+IrZSK5xvNZNfT1NgV+u5l3SKaLcxY+lzzypd/3YTHoGdI3I74Jak=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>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</X509Certificate><X509Certificate>MIIGsDCCBJigAwIBAgIQCK1AsmDSnEyfXs2pvZOu2TANBgkqhkiG9w0BAQwFADBiMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3d3cuZGlnaWNlcnQuY29tMSEwHwYDVQQDExhEaWdpQ2VydCBUcnVzdGVkIFJvb3QgRzQwHhcNMjEwNDI5MDAwMDAwWhcNMzYwNDI4MjM1OTU5WjBpMQswCQYDVQQGEwJVUzEXMBUGA1UEChMORGlnaUNlcnQsIEluYy4xQTA/BgNVBAMTOERpZ2lDZXJ0IFRydXN0ZWQgRzQgQ29kZSBTaWduaW5nIFJTQTQwOTYgU0hBMzg0IDIwMjEgQ0ExMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA1bQvQtAorXi3XdU5WRuxiEL1M4zrPYGXcMW7xIUmMJ+kjmjYXPXrNCQH4UtP03hD9BfXHtr50tVnGlJPDqFX/IiZwZHMgQM+TXAkZLON4gh9NH1MgFcSa0OamfLFOx/y78tHWhOmTLMBICXzENOLsvsI8IrgnQnAZaf6mIBJNYc9URnokCF4RS6hnyzhGMIazMXuk0lwQjKP+8bqHPNlaJGiTUyCEUhSaN4QvRRXXegYE2XFf7JPhSxIpFaENdb5LpyqABXRN/4aBpTCfMjqGzLmysL0p6MDDnSlrzm2q2AS4+jWufcx4dyt5Big2MEjR0ezoQ9uo6ttmAaDG7dqZy3SvUQakhCBj7A7CdfHmzJawv9qYFSLScGT7eG0XOBv6yb5jNWy+TgQ5urOkfW+0/tvk2E0XLyTRSiDNipmKF+wc86LJiUGsoPUXPYVGUztYuBeM/Lo6OwKp7ADK5GyNnm+960IHnWmZcy740hQ83eRGv7bUKJGyGFYmPV8AhY8gyitOYbs1LcNU9D4R+Z1MI3sMJN2FKZbS110YU0/EpF23r9Yy3IQKUHw1cVtJnZoEUETWJrcJisB9IlNWdt4z4FKPkBHX8mBUHOFECMhWWCKZFTBzCEa6DgZfGYczXg4RTCZT/9jT0y7qg0IU0F8WD1Hs/q27IwyCQLMbDwMVhECAwEAAaOCAVkwggFVMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFGg34Ou2O/hfEYb7/mF7CIhl9E5CMB8GA1UdIwQYMBaAFOzX44LScV1kTN8uZz/nupiuHA9PMA4GA1UdDwEB/wQEAwIBhjATBgNVHSUEDDAKBggrBgEFBQcDAzB3BggrBgEFBQcBAQRrMGkwJAYIKwYBBQUHMAGGGGh0dHA6Ly9vY3NwLmRpZ2ljZXJ0LmNvbTBBBggrBgEFBQcwAoY1aHR0cDovL2NhY2VydHMuZGlnaWNlcnQuY29tL0RpZ2lDZXJ0VHJ1c3RlZFJvb3RHNC5jcnQwQwYDVR0fBDwwOjA4oDagNIYyaHR0cDovL2NybDMuZGlnaWNlcnQuY29tL0RpZ2lDZXJ0VHJ1c3RlZFJvb3RHNC5jcmwwHAYDVR0gBBUwEzAHBgVngQwBAzAIBgZngQwBBAEwDQYJKoZIhvcNAQEMBQADggIBADojRD2NCHbuj7w6mdNW4AIapfhINPMstuZ0ZveUcrEAyq9sMCcTEp6QRJ9L/Z6jfCbVN7w6XUhtldU/SfQnuxaBRVD9nL22heB2fjdxyyL3WqqQz/WTauPrINHVUHmImoqKwba9oUgYftzYgBoRGRjNYZmBVvbJ43bnxOQbX0P4PpT/djk9ntSZz0rdKOtfJqGVWEjVGv7XJz/9kNF2ht0csGBc8w2o7uCJob054ThO2m67Np375SFTWsPK6Wrxoj7bQ7gzyE84FJKZ9d3OVG3ZXQIUH0AzfAPilbLCIXVzUstG2MQ0HKKlS43Nb3Y3LIU/Gs4m6Ri+kAewQ3+ViCCCcPDMyu/9KTVcH4k4Vfc3iosJocsL6TEa/y4ZXDlx4b6cpwoG1iZnt5LmTl/eeqxJzy6kdJKt2zyknIYf48FWGysj/4+16oh7cGvmoLr9Oj9FpsToFpFSi0HASIRLlk2rREDjjfAVKM7t8RhWByovEMQMCGQ8M4+uKIw8y4+ICw2/O/TOHnuO77Xry7fwdxPm5yg/rBKupS8ibEH5glwVZsxsDsrFhsP2JjMMB0ug0wcCampAMEhLNKhRILutG4UI4lkNbcoFUCvqShyepf2gpx8GdOfy1lKQ/a+FSCH5Vzu0nAPthkX0tGFuv2jiJmCG6sivqf6UHedjGzqGVnhO</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
+  <file name="x64\leptonica-1.82.0.dll" size="4168192">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>38s+btCxa8Vb/bz1NUPP5Co1S4fD41vTqV7r8AXXPnY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="x64\tesseract50.dll" size="2788352">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>3k0E7HUJU3TZj13Xpg0U1+Lg92WJ22k+zPeuZYvoyys=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="x86\leptonica-1.82.0.dll" size="3379712">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>FwAzARCtqOTwf7BjkV5g4rWFrYfZsZSAk5ReRkW2bQg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="x86\tesseract50.dll" size="2336768">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f0hzzbeLnNGMBp6uQ0043RTph1MYZkYzV89RwBYkGCA=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=Zucchetti SpA, O=Zucchetti SpA, L=Lodi, S=Lombardia, C=IT" issuerKeyHash="6837e0ebb63bf85f1186fbfe617b088865f44e42" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>nnzQWl/KwUtjkobMqUOVrz0GcjXru7LqYzAkPkxHiIk=</DigestValue></Reference></SignedInfo><SignatureValue>PVStvHKIRCOxuNu2qXz94vFROhAyNbO7hcso6e5tt+OtO1Kyk+nEVHxrurHLw2VUBTUulCLMmhnJ/tiVAdkS0bT2yFlEhVZ9ek3/qipf2kIWG44nYkfU+R0GQAwg8cS0xOVGqNEViRqHndL75LIyYrXkQ2V/BluUnIZ/L9gQwezcITPLQvaln2QFtyAuVSRYym2z/FvyWI4crrbIc9HHofJ4Ox8yp96QSH9AHqgAjS/wGVN0Vrr6oggbP2ipM+6qglbCB7Q9blgSFVKM2cD9nYUQs1Y80IVJ3m7V3Sqj0JXsivlpVIhxn+8Ah8+K7TNIEiVkTsc0ci/5AMWSCwqew2KLE49FmZeKoBMn0Lk4vJiOnxWujzjfoy8fB2joseolwiBBc+SwG/JqgCWGnFUKIhOXSLv+TSUazbwdWGMnnTjn8yZto4h0JYSaQWX/FjVIyzyiItMO7LVsAMJnKUQMObddU1xBbRN57tMlnn8c4BQ296pU3FW9nPhfWXQcsEnU46P74wD0B8Kb/uX7womM9e+c9s86E6HJjAMienoZoYEf2Lly5uL8CVGtvm3+IpzHK/+GktBUCwQTwV/NPYNeVEXmpHgLUN+JFdEj65WhxXvOAr49OZxrRzNkogsZpEdFddSxFdw9UuvL2vfKIfFzKIhvjYtRzKYArzBUwfiU1ow=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>3TaQlQcBgxfabFLVq5czkhW1gTdCfXaoUnx2VRkKnlDbeA/mktrWbKwKBQCGLboy734CoJz/7aQys0sQJ25CLh7Btcu8OKpTgyV1oO4sIg8z2XYOA258LFYW0dlDdkBpU6nOsaSIUbefsa+2WLOA9V1BI7P54GbSVPbcam9AsM4bI6pH+PxxPHIR24LLXOxmLx6UMiP3QILtPlasERpDL/l19mnpAr8EaHavGBHLYgZRtqxS5fG6o4fG+Dkd9l2Mxveb3OGXLesJquS3h9NRfVwEEImjTUMRcHIJwNxz1hm9d8yxWUc5M2jhiN3FMsvHRgi6/skIEAvZuNX6obNG3Sm/PR3+M+KNVEa0BS0zHUGzEjbw6KzS4fKLFWtnkdYwE5g3A0nrkX8YURP5YoySbkV07qJ/cu+pgcfmU5oCk8bIUYFK3cVCuRGsqbCj1h8jjriXSXeifgx47CvTHA2XozCuYnUeoZQkmc+nhF7LqrbRdRtJVXdQpucb5N/QoDW0z9XmIY33fLWnPH86yK9MP3QP95B03VR4vgW0zzHzeYOC8pU/eKLdMjlgE4NXmI7p1a+cwjQXA6H9yJ6N0v4g/c1fI1sjHCrihZ7V9+JgojZSbBCST/PsWp+IrZSK5xvNZNfT1NgV+u5l3SKaLcxY+lzzypd/3YTHoGdI3I74Jak=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="8988474c3e243063eab2bbeb3572063daf9543a9cc8692634bc1ca5f5ad07c9e" Description="" Url=""><as:assemblyIdentity name="mcr.exe" version="3.0.0.79" publicKeyToken="ac16bcc02850b6f8" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=Zucchetti SpA, O=Zucchetti SpA, L=Lodi, S=Lombardia, C=IT</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>11hUegTnOkpkkpiNbB9PZIvg+ICtLdHTdTbqW3RAIeE=</DigestValue></Reference></SignedInfo><SignatureValue>fihsYA7ocEjvvuw+X6w8S3kL8JqQvnTzS89+r3DhrDL+VP0+R/Lbf1kmRQsaK1JrfXNlIus8+/lVFnLnJ7d/p02SLJsN+TY7DKVN8p+ZDkvi/jd5fxRCF0HGeeFaou/dkefbzREAdlRQN1FyAu07HmA3tL3TfXDnB4KLF0AkgxDZuOb8VB9/l6RK9RqDSD3sr7Gmsg6FUpAcOHKFb78BJyIf7WFLcskoRrxcLb7izjSi37Evw9OY2+WF0plgurdEf0xusFxR9bG5WeMDjRoLgrrsK4Glde/8C50/fJeDX+maFwXX8OLUvaYLmTSCDdKseKDyTuhmsNG24k5ZTQ5BAVI1BnKaheZ4GvU8qxHypAI9gc2qere+0Ad+CFeSA6qCsguSb49FPBuwG4YjzlHWShjGO/xelOqGq/5HCXb5siuu6hkppE6ttwaHRIg+iD/v8nkHwoILVGPiXzaKftB45kJka/JLWD/e6+tXV4Zr7wPKGnSXBfGRCZkMawmnJDapcP323bex6GtpdGImOfDYNzJKOBnk18aZHZqdp2D5yT5+TvG90T6NE47oOTUkUp+czbVOYc7LWVrxMuA3/Dek3FwK3JNjoZk2Y0L8FJXDOs07iVkLjOenRuhAVHzDZXRZb+ns/gbheRObV+GhFuCaPBvZ+dnYPCaHl4Fe16w6OOg=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>3TaQlQcBgxfabFLVq5czkhW1gTdCfXaoUnx2VRkKnlDbeA/mktrWbKwKBQCGLboy734CoJz/7aQys0sQJ25CLh7Btcu8OKpTgyV1oO4sIg8z2XYOA258LFYW0dlDdkBpU6nOsaSIUbefsa+2WLOA9V1BI7P54GbSVPbcam9AsM4bI6pH+PxxPHIR24LLXOxmLx6UMiP3QILtPlasERpDL/l19mnpAr8EaHavGBHLYgZRtqxS5fG6o4fG+Dkd9l2Mxveb3OGXLesJquS3h9NRfVwEEImjTUMRcHIJwNxz1hm9d8yxWUc5M2jhiN3FMsvHRgi6/skIEAvZuNX6obNG3Sm/PR3+M+KNVEa0BS0zHUGzEjbw6KzS4fKLFWtnkdYwE5g3A0nrkX8YURP5YoySbkV07qJ/cu+pgcfmU5oCk8bIUYFK3cVCuRGsqbCj1h8jjriXSXeifgx47CvTHA2XozCuYnUeoZQkmc+nhF7LqrbRdRtJVXdQpucb5N/QoDW0z9XmIY33fLWnPH86yK9MP3QP95B03VR4vgW0zzHzeYOC8pU/eKLdMjlgE4NXmI7p1a+cwjQXA6H9yJ6N0v4g/c1fI1sjHCrihZ7V9+JgojZSbBCST/PsWp+IrZSK5xvNZNfT1NgV+u5l3SKaLcxY+lzzypd/3YTHoGdI3I74Jak=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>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</X509Certificate><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
